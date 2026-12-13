@@ -64,7 +64,7 @@
         <button onclick="toggleSEOPanel()" class="relative bg-amber-500 hover:bg-amber-400 text-white text-sm font-bold px-4 py-2.5 rounded-lg transition flex items-center gap-2 shadow-sm">
           <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/></svg>
           רשימת SEO
-          <span id="seoHeaderBadge" class="bg-white text-amber-600 text-xs font-extrabold px-1.5 py-0.5 rounded-full leading-none">50/50</span>
+          <span id="seoHeaderBadge" class="bg-white text-amber-600 text-xs font-extrabold px-1.5 py-0.5 rounded-full leading-none">55/55</span>
         </button>
       </div>
     </div>
@@ -185,7 +185,7 @@
         <button onclick="setCategory('all')" data-cat="all" class="cat-btn bg-blue-600 text-white text-xs font-bold px-3.5 py-2 rounded-lg transition shadow-sm">הכל</button>
         <button onclick="setCategory('seo')" data-cat="seo" class="cat-btn bg-amber-50 hover:bg-amber-100 text-amber-800 border border-amber-300 text-xs font-bold px-3.5 py-2 rounded-lg transition flex items-center gap-1.5 shadow-sm">
           <svg class="w-3.5 h-3.5 fill-amber-500 text-amber-600" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
-          50 מילות SEO הנבחרות
+          55 מילות SEO הנבחרות
         </button>
         <button onclick="setCategory('pension')" data-cat="pension" class="cat-btn bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-semibold px-3.5 py-2 rounded-lg transition">1. פנסיה ופרישה</button>
         <button onclick="setCategory('study')" data-cat="study" class="cat-btn bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-semibold px-3.5 py-2 rounded-lg transition">2. קרנות השתלמות</button>
@@ -257,6 +257,8 @@
           { kw: 'ניוד קרן פנסיה', vol: 480, type: 'ביטוי זהב', note: 'העברת קרן פנסיה לצורך שיפור תנאים ודמי ניהול', isBrand: false },
           { kw: 'קרן פנסיה לעצמאים', vol: 320, type: 'ביטוי זהב', note: 'פתיחת קרן פנסיה לעצמאים לניצול הטבות מס ופנסיית חובה', isBrand: false },
           { kw: 'פתיחת קרן פנסיה לעצמאי', vol: 210, type: 'ביטוי זהב', note: 'הצטרפות מהירה ופתיחת קופה לעצמאים', isBrand: false },
+          { kw: 'מתכנן פרישה', vol: 480, type: 'ביטוי זהב', note: 'ליווי פרישה אישי, אופטימיזציית מיסוי וקיבוע זכויות', isBrand: false },
+          { kw: 'תכנון פרישה מחיר', vol: 140, type: 'כוונת רכישה', note: 'בירור עלויות לליווי ותכנון פרישה לפנסיה', isBrand: false },
           // Brands
           { kw: 'הראל פנסיה', vol: 22200, type: 'מותג / חברה', note: 'סקירה והשוואת קרן הפנסיה של הראל', isBrand: true },
           { kw: 'הפניקס פנסיה', vol: 4400, type: 'מותג / חברה', note: 'סקירה והשוואת מסלולי הפניקס', isBrand: true },
@@ -518,7 +520,8 @@
           { kw: 'ביטוח משכנתא מחיר', vol: 480, type: 'כוונת רכישה', note: 'בדיקת עלויות פרמיה לפני סגירה', isBrand: false },
           { kw: 'ביטוח משכנתא סוכן ביטוח', vol: 260, type: 'ביטוי זהב', note: 'פנייה ישירה לסוכן להוזלת עלויות ביטוח המשכנתא', isBrand: false },
           { kw: 'הוזלת ביטוח משכנתא', vol: 320, type: 'ביטוי זהב', note: 'חיסכון אלפי שקלים לאורך חיי המשכנתא בהשוואה לבנקים', isBrand: false },
-          { kw: 'מעבר ביטוח משכנתא מהבנק', vol: 210, type: 'ביטוי זהב', note: 'העברת הפוליסה מהבנק לסוכנות ביטוח במחיר מוזל', isBrand: false }
+          { kw: 'מעבר ביטוח משכנתא מהבנק', vol: 210, type: 'ביטוי זהב', note: 'העברת הפוליסה מהבנק לסוכנות ביטוח במחיר מוזל', isBrand: false },
+          { kw: 'ייעוץ משכנתא', vol: 1900, type: 'ביטוי זהב', note: 'בניית תמהיל משכנתא מותאם וחיבור לביטוח משכנתא מוזל', isBrand: false }
         ]
       },
       {
@@ -533,7 +536,10 @@
           { kw: 'ביטוח מחלות קשות מומלץ', vol: 90, type: 'ביטוי זהב', note: 'בחירת פוליסת מחלות קשות הטובה ביותר', isBrand: false },
           { kw: 'ביטוח בריאות פרטי השוואה', vol: 390, type: 'ביטוי זהב', note: 'השוואת פוליסות בריאות פרטיות מול שב"ן', isBrand: false },
           { kw: 'ביטוח בריאות פרטי כמה עולה', vol: 260, type: 'כוונת רכישה', note: 'בדיקת תעריפים ומחירים לכיסוי פרטי', isBrand: false },
+          { kw: 'משלים שבן', vol: 320, type: 'ביטוי זהב', note: 'רובד משלים לקופת החולים לכיסוי תרופות, השתלות וניתוחים פרטיים', isBrand: false },
+          { kw: 'ביטוח בריאות לעובדים זרים', vol: 590, type: 'ביטוי זהב', note: 'פוליסת בריאות ייעודית לעובדים זרים, סיעוד ומסעדות/חקלאות', isBrand: false },
           { kw: 'סוכן ביטוח בריאות פרטי', vol: 170, type: 'ביטוי זהב', note: 'התאמה אישית של רובד ביטוחי ללא כפילויות', isBrand: false },
+          { kw: 'ביטוח חיים פרטי כמה עולה', vol: 210, type: 'כוונת רכישה', note: 'בדיקת מחיר לביטוח חיים פרטי למשפחה', isBrand: false },
           { kw: 'השוואת ביטוח חיים', vol: 320, type: 'ביטוי זהב', note: 'השוואת מחירי ריסק וביטוח חיים פרטי', isBrand: false },
           { kw: 'ביטוח חיים כמה עולה', vol: 210, type: 'כוונת רכישה', note: 'בדיקת עלות ביטוח חיים למשפחה', isBrand: false },
           { kw: 'ביטוח מחלות קשות האם כדאי', vol: 70, type: 'ביטוי זהב', note: 'מתלבטים הזקוקים להכוונה של סוכן ביטוח', isBrand: false },
@@ -617,6 +623,7 @@
           { kw: 'בדיקת ביטוחים קיימים', vol: 390, type: 'כוונת רכישה', note: 'בירור מה מבוטח ומה חסר בכיסויי המשפחה', isBrand: false },
           { kw: 'בדיקת כפל ביטוחים', vol: 320, type: 'ביטוי זהב', note: 'איתור תשלומים כפולים וביטול פוליסות מיותרות', isBrand: false },
           { kw: 'כפל ביטוחי בריאות', vol: 210, type: 'ביטוי זהב', note: 'בדיקת כפילויות בין קופת חולים לביטוח בריאות פרטי', isBrand: false },
+          { kw: 'כפל ביטוחי חיים', vol: 170, type: 'ביטוי זהב', note: 'בדיקת כפל בין ביטוחי משכנתא, פנסיה וריסק פרטי', isBrand: false },
           { kw: 'הוצאת דוח מסלקה פנסיונית', vol: 590, type: 'ביטוי זהב', note: 'הפקת תמונת מצב פנסיונית מלאה מכל חברות הביטוח והגמל', isBrand: false },
           { kw: 'איתור כספי פנסיה אבודים', vol: 720, type: 'ביטוי זהב', note: 'מציאת חסכונות פנסיוניים לא פעילים ואיחוד חשבונות', isBrand: false }
         ]
@@ -626,11 +633,17 @@
         title: '9. תחום ביטוחים אלמנטריים, עסקים ונסיעות לחו"ל',
         subtitle: 'ביטוחי רכב לעסק, ביטוח עסק קטן ומשרד, ביטוח דירה ומבנה ונסיעות לחו"ל',
         keywords: [
+          { kw: 'ביטוח אחריות מקצועית מחיר', vol: 390, type: 'כוונת רכישה', note: 'הצעות מחיר לבעלי מקצועות חופשיים, יועצים, רו"ח ומתכנתים', isBrand: false },
+          { kw: 'ביטוח עובדים', vol: 320, type: 'ביטוי זהב', note: 'ביטוח חבות מעבידים והגנה לעסק מפני תביעות עובדים', isBrand: false },
+          { kw: 'ביטוח עסק', vol: 720, type: 'ביטוי ראשי', note: 'פתרונות ביטוח מלאים לעסקים קטנים, בינוניים וחנויות', isBrand: false },
+          { kw: 'ביטוח משאיות לעסק', vol: 210, type: 'כוונת רכישה', note: 'ביטוח ציי הובלה, רכבים כבדים ומשאיות מסחריות', isBrand: false },
+          { kw: 'ביטוח רכב השוואה', vol: 1300, type: 'ביטוי זהב', note: 'השוואת מחירי ביטוח מקיף וחובה בין חברות הביטוח', isBrand: false },
           { kw: 'ביטוח רכב לעסק', vol: 390, type: 'כוונת רכישה', note: 'ביטוח ציי רכב ורכבים עסקיים ומסחריים', isBrand: false },
           { kw: 'ביטוח רכב עסקי השוואה', vol: 210, type: 'ביטוי זהב', note: 'השוואת מחירי ביטוח לרכבי חברה ועצמאים', isBrand: false },
           { kw: 'ביטוח עסק קטן', vol: 320, type: 'ביטוי זהב', note: 'חבילת ביטוח מותאמת לעסקים קטנים ובינוניים', isBrand: false },
           { kw: 'ביטוח משרד', vol: 260, type: 'כוונת רכישה', note: 'כיסוי למבנה, תכולה, צד ג וחבות מעבידים', isBrand: false },
           { kw: 'ביטוח דירה ותכולה', vol: 720, type: 'ביטוי ראשי', note: 'ביטוח מקיף לבית ולרכוש', isBrand: false },
+          { kw: 'ביטוח מבנה דירה צד ג', vol: 260, type: 'כוונת רכישה', note: 'כיסוי מבנה דירה כולל אחריות צד שלישי (נזקי צנרת ושכנים)', isBrand: false },
           { kw: 'ביטוח מבנה דירה', vol: 480, type: 'כוונת רכישה', note: 'הגנה מפני נזקי מבנה, צנרת ורעידות אדמה', isBrand: false },
           { kw: 'ביטוח נסיעות לחו"ל מחיר', vol: 590, type: 'כוונת רכישה', note: 'השוואת עלויות ביטוח רפואי ומטען לחו"ל', isBrand: false },
           { kw: 'ביטוח נסיעות לחו"ל למשפחה', vol: 390, type: 'ביטוי זהב', note: 'הרחבות לילדים, ביטול נסיעה וכבודה', isBrand: false }
@@ -732,7 +745,7 @@
                     <tr class="hover:bg-blue-50/40 transition ${inSEO ? 'bg-amber-50/40' : ''}">
                       <td class="py-3 px-6 font-bold text-slate-900">
                         <div class="flex items-center gap-2.5">
-                          <button onclick="toggleKwSEO(this)" data-kw="${item.kw.replace(/"/g, '&quot;')}" data-cat="${section.title.replace(/"/g, '&quot;')}" title="${inSEO ? 'הסר מרשימת 50 מילות SEO' : 'הוסף לרשימת 50 מילות SEO'}" class="p-1 rounded hover:bg-amber-100/70 transition flex-shrink-0 ${inSEO ? 'text-amber-500' : 'text-slate-300 hover:text-amber-400'}">
+                          <button onclick="toggleKwSEO(this)" data-kw="${item.kw.replace(/"/g, '&quot;')}" data-cat="${section.title.replace(/"/g, '&quot;')}" title="${inSEO ? 'הסר מרשימת ' + MAX_SEO_KEYWORDS + ' מילות SEO' : 'הוסף לרשימת ' + MAX_SEO_KEYWORDS + ' מילות SEO'}" class="p-1 rounded hover:bg-amber-100/70 transition flex-shrink-0 ${inSEO ? 'text-amber-500' : 'text-slate-300 hover:text-amber-400'}">
                             <svg class="w-4 h-4 ${inSEO ? 'fill-amber-400 stroke-amber-500' : 'fill-none stroke-current'}" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                               <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
                             </svg>
@@ -801,10 +814,10 @@
     <div class="bg-slate-900 text-white px-5 py-4 flex items-center justify-between flex-shrink-0">
       <div>
         <h3 class="font-extrabold text-base">⭐ רשימת מילות מפתח לקידום</h3>
-        <p class="text-xs text-slate-400 mt-0.5">הוסף, הסר או ערוך – עד 50 מילות מפתח</p>
+        <p class="text-xs text-slate-400 mt-0.5">הוסף, הסר או ערוך – עד 55 מילות מפתח</p>
       </div>
       <div class="flex items-center gap-2">
-        <span id="seoBadge" class="text-xs font-extrabold px-2.5 py-1 rounded-full bg-emerald-500 text-white">50/50</span>
+        <span id="seoBadge" class="text-xs font-extrabold px-2.5 py-1 rounded-full bg-emerald-500 text-white">55/55</span>
         <button onclick="toggleSEOPanel()" class="text-slate-400 hover:text-white p-1 rounded transition">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
         </button>
@@ -817,7 +830,7 @@
         <div id="seoProgressBar" class="h-1.5 rounded-full bg-emerald-500 transition-all duration-300" style="width:100%"></div>
       </div>
       <div class="flex justify-between text-xs text-slate-400 mt-1">
-        <span id="seoCountLabel">50 מילות מפתח נבחרו</span>
+        <span id="seoCountLabel">55 מילות מפתח נבחרו</span>
         <span id="seoSlotLabel" class="text-emerald-400 font-semibold">מלא</span>
       </div>
     </div>
@@ -835,14 +848,14 @@
     <!-- Filter by Category -->
     <div class="px-4 pt-3 pb-2 flex-shrink-0 border-b border-slate-100">
       <div class="flex gap-1.5 flex-wrap">
-        <button onclick="setSEOFilter('all')" data-filter="all" class="seo-filter-btn text-xs font-bold px-2.5 py-1 rounded-md bg-slate-800 text-white transition">הכל (50)</button>
-        <button onclick="setSEOFilter('בדיקת תיק ביטוחי, כפל ביטוחים ומסלקה')" data-filter="בדיקת תיק ביטוחי, כפל ביטוחים ומסלקה" class="seo-filter-btn text-xs font-semibold px-2.5 py-1 rounded-md bg-slate-100 text-slate-600 hover:bg-slate-200 transition">1. תיק ומסלקה (7)</button>
-        <button onclick="setSEOFilter('ביטוח בריאות, מחלות קשות וחיים פרטיים')" data-filter="ביטוח בריאות, מחלות קשות וחיים פרטיים" class="seo-filter-btn text-xs font-semibold px-2.5 py-1 rounded-md bg-slate-100 text-slate-600 hover:bg-slate-200 transition">2. בריאות וחיים (8)</button>
-        <button onclick="setSEOFilter('ביטוח חיים למשכנתא')" data-filter="ביטוח חיים למשכנתא" class="seo-filter-btn text-xs font-semibold px-2.5 py-1 rounded-md bg-slate-100 text-slate-600 hover:bg-slate-200 transition">3. משכנתא (5)</button>
-        <button onclick="setSEOFilter('פנסיה, קופות גמל ותכנון פרישה')" data-filter="פנסיה, קופות גמל ותכנון פרישה" class="seo-filter-btn text-xs font-semibold px-2.5 py-1 rounded-md bg-slate-100 text-slate-600 hover:bg-slate-200 transition">4. פנסיה וגמל (7)</button>
-        <button onclick="setSEOFilter('עצמאים – פנסיה וקרנות השתלמות')" data-filter="עצמאים – פנסיה וקרנות השתלמות" class="seo-filter-btn text-xs font-semibold px-2.5 py-1 rounded-md bg-slate-100 text-slate-600 hover:bg-slate-200 transition">5. עצמאים (8)</button>
-        <button onclick="setSEOFilter('תיקון 190 ופמילי אופיס')" data-filter="תיקון 190 ופמילי אופיס" class="seo-filter-btn text-xs font-semibold px-2.5 py-1 rounded-md bg-slate-100 text-slate-600 hover:bg-slate-200 transition">6. תיקון 190 ופמילי אופיס (7)</button>
-        <button onclick="setSEOFilter('ביטוחים אלמנטריים, עסקים ונסיעות לחו&quot;ל')" data-filter="ביטוחים אלמנטריים, עסקים ונסיעות לחו&quot;ל" class="seo-filter-btn text-xs font-semibold px-2.5 py-1 rounded-md bg-slate-100 text-slate-600 hover:bg-slate-200 transition">7. אלמנטרי ונסיעות (8)</button>
+        <button onclick="setSEOFilter('all')" data-filter="all" class="seo-filter-btn text-xs font-bold px-2.5 py-1 rounded-md bg-slate-800 text-white transition">הכל (55)</button>
+        <button onclick="setSEOFilter('בדיקת תיק ביטוחי, כפל ביטוחים ומסלקה')" data-filter="בדיקת תיק ביטוחי, כפל ביטוחים ומסלקה" class="seo-filter-btn text-xs font-semibold px-2.5 py-1 rounded-md bg-slate-100 text-slate-600 hover:bg-slate-200 transition">1. תיק ומסלקה (8)</button>
+        <button onclick="setSEOFilter('ביטוח בריאות, מחלות קשות וחיים פרטיים')" data-filter="ביטוח בריאות, מחלות קשות וחיים פרטיים" class="seo-filter-btn text-xs font-semibold px-2.5 py-1 rounded-md bg-slate-100 text-slate-600 hover:bg-slate-200 transition">2. בריאות וחיים (10)</button>
+        <button onclick="setSEOFilter('ביטוח חיים למשכנתא')" data-filter="ביטוח חיים למשכנתא" class="seo-filter-btn text-xs font-semibold px-2.5 py-1 rounded-md bg-slate-100 text-slate-600 hover:bg-slate-200 transition">3. משכנתא (6)</button>
+        <button onclick="setSEOFilter('פנסיה, קופות גמל ותכנון פרישה')" data-filter="פנסיה, קופות גמל ותכנון פרישה" class="seo-filter-btn text-xs font-semibold px-2.5 py-1 rounded-md bg-slate-100 text-slate-600 hover:bg-slate-200 transition">4. פנסיה וגמל (9)</button>
+        <button onclick="setSEOFilter('עצמאים – פנסיה וקרנות השתלמות')" data-filter="עצמאים – פנסיה וקרנות השתלמות" class="seo-filter-btn text-xs font-semibold px-2.5 py-1 rounded-md bg-slate-100 text-slate-600 hover:bg-slate-200 transition">5. עצמאים (7)</button>
+        <button onclick="setSEOFilter('תיקון 190 ופמילי אופיס')" data-filter="תיקון 190 ופמילי אופיס" class="seo-filter-btn text-xs font-semibold px-2.5 py-1 rounded-md bg-slate-100 text-slate-600 hover:bg-slate-200 transition">6. תיקון 190 ופמילי אופיס (5)</button>
+        <button onclick="setSEOFilter('ביטוחים אלמנטריים, עסקים ונסיעות לחו&quot;ל')" data-filter="ביטוחים אלמנטריים, עסקים ונסיעות לחו&quot;ל" class="seo-filter-btn text-xs font-semibold px-2.5 py-1 rounded-md bg-slate-100 text-slate-600 hover:bg-slate-200 transition">7. אלמנטרי ונסיעות (10)</button>
       </div>
     </div>
 
@@ -869,68 +882,75 @@
        SEO KEYWORDS PANEL – LOGIC
        ============================================================ */
 
+    const MAX_SEO_KEYWORDS = 55;
+
     const initialSEOKeywords = [
-      // 1. בדיקת תיק ביטוחי, כפל ביטוחים ומסלקה
+      // 1. בדיקת תיק ביטוחי, כפל ביטוחים ומסלקה (8)
       { kw: 'בדיקת תיק ביטוחי',                  cat: 'בדיקת תיק ביטוחי, כפל ביטוחים ומסלקה' },
       { kw: 'בדיקת תיק ביטוחי חינם',             cat: 'בדיקת תיק ביטוחי, כפל ביטוחים ומסלקה' },
       { kw: 'בדיקת ביטוחים קיימים',              cat: 'בדיקת תיק ביטוחי, כפל ביטוחים ומסלקה' },
       { kw: 'בדיקת כפל ביטוחים',                 cat: 'בדיקת תיק ביטוחי, כפל ביטוחים ומסלקה' },
       { kw: 'כפל ביטוחי בריאות',                 cat: 'בדיקת תיק ביטוחי, כפל ביטוחים ומסלקה' },
+      { kw: 'כפל ביטוחי חיים',                   cat: 'בדיקת תיק ביטוחי, כפל ביטוחים ומסלקה' },
       { kw: 'הוצאת דוח מסלקה פנסיונית',          cat: 'בדיקת תיק ביטוחי, כפל ביטוחים ומסלקה' },
       { kw: 'איתור כספי פנסיה אבודים',           cat: 'בדיקת תיק ביטוחי, כפל ביטוחים ומסלקה' },
 
-      // 2. ביטוח בריאות, מחלות קשות וחיים פרטיים
+      // 2. ביטוח בריאות, מחלות קשות וחיים פרטיים (10)
       { kw: 'ביטוח מחלות קשות השוואה',           cat: 'ביטוח בריאות, מחלות קשות וחיים פרטיים' },
       { kw: 'ביטוח מחלות קשות מחיר',             cat: 'ביטוח בריאות, מחלות קשות וחיים פרטיים' },
       { kw: 'ביטוח מחלות קשות מומלץ',            cat: 'ביטוח בריאות, מחלות קשות וחיים פרטיים' },
       { kw: 'ביטוח בריאות פרטי השוואה',          cat: 'ביטוח בריאות, מחלות קשות וחיים פרטיים' },
-      { kw: 'ביטוח בריאות פרטי כמה עולה',        cat: 'ביטוח בריאות, מחלות קשות וחיים פרטיים' },
+      { kw: 'משלים שבן',                         cat: 'ביטוח בריאות, מחלות קשות וחיים פרטיים' },
+      { kw: 'ביטוח בריאות לעובדים זרים',         cat: 'ביטוח בריאות, מחלות קשות וחיים פרטיים' },
       { kw: 'סוכן ביטוח בריאות פרטי',            cat: 'ביטוח בריאות, מחלות קשות וחיים פרטיים' },
+      { kw: 'ביטוח חיים פרטי כמה עולה',          cat: 'ביטוח בריאות, מחלות קשות וחיים פרטיים' },
       { kw: 'השוואת ביטוח חיים',                 cat: 'ביטוח בריאות, מחלות קשות וחיים פרטיים' },
       { kw: 'ביטוח חיים כמה עולה',                cat: 'ביטוח בריאות, מחלות קשות וחיים פרטיים' },
 
-      // 3. ביטוח חיים למשכנתא
+      // 3. ביטוח חיים למשכנתא (6)
       { kw: 'השוואת ביטוחי משכנתא',              cat: 'ביטוח חיים למשכנתא' },
       { kw: 'ביטוח משכנתא מחיר',                 cat: 'ביטוח חיים למשכנתא' },
       { kw: 'ביטוח משכנתא סוכן ביטוח',          cat: 'ביטוח חיים למשכנתא' },
       { kw: 'הוזלת ביטוח משכנתא',                cat: 'ביטוח חיים למשכנתא' },
       { kw: 'מעבר ביטוח משכנתא מהבנק',           cat: 'ביטוח חיים למשכנתא' },
+      { kw: 'ייעוץ משכנתא',                      cat: 'ביטוח חיים למשכנתא' },
 
-      // 4. פנסיה, קופות גמל ותכנון פרישה
+      // 4. פנסיה, קופות גמל ותכנון פרישה (9)
       { kw: 'השוואת קרנות פנסיה',                cat: 'פנסיה, קופות גמל ותכנון פרישה' },
       { kw: 'השוואת דמי ניהול פנסיה',            cat: 'פנסיה, קופות גמל ותכנון פרישה' },
       { kw: 'בדיקת פנסיה',                        cat: 'פנסיה, קופות גמל ותכנון פרישה' },
       { kw: 'יועץ פנסיוני מומלץ',                cat: 'פנסיה, קופות גמל ותכנון פרישה' },
       { kw: 'ניוד קרן פנסיה',                    cat: 'פנסיה, קופות גמל ותכנון פרישה' },
       { kw: 'קיבוע זכויות פנסיה',                 cat: 'פנסיה, קופות גמל ותכנון פרישה' },
+      { kw: 'מתכנן פרישה',                        cat: 'פנסיה, קופות גמל ותכנון פרישה' },
+      { kw: 'תכנון פרישה מחיר',                   cat: 'פנסיה, קופות גמל ותכנון פרישה' },
       { kw: 'פתיחת קופת גמל להשקעה',             cat: 'פנסיה, קופות גמל ותכנון פרישה' },
 
-      // 5. עצמאים – פנסיה וקרנות השתלמות
+      // 5. עצמאים – פנסיה וקרנות השתלמות (7)
       { kw: 'קרן פנסיה לעצמאים',                  cat: 'עצמאים – פנסיה וקרנות השתלמות' },
       { kw: 'פנסיה לעצמאים',                      cat: 'עצמאים – פנסיה וקרנות השתלמות' },
-      { kw: 'פתיחת קרן פנסיה לעצמאי',            cat: 'עצמאים – פנסיה וקרנות השתלמות' },
       { kw: 'קרנות השתלמות לעצמאים',             cat: 'עצמאים – פנסיה וקרנות השתלמות' },
       { kw: 'פתיחת קרן השתלמות לעצמאי',          cat: 'עצמאים – פנסיה וקרנות השתלמות' },
       { kw: 'בדיקת קרנות השתלמות',              cat: 'עצמאים – פנסיה וקרנות השתלמות' },
       { kw: 'דמי ניהול קרנות השתלמות',          cat: 'עצמאים – פנסיה וקרנות השתלמות' },
       { kw: 'קרן השתלמות מומלצת',               cat: 'עצמאים – פנסיה וקרנות השתלמות' },
 
-      // 6. תיקון 190 ופמילי אופיס
-      { kw: 'תיקון 190 השוואה',                  cat: 'תיקון 190 ופמילי אופיס' },
-      { kw: 'הפקדה לתיקון 190',                  cat: 'תיקון 190 ופמילי אופיס' },
+      // 6. תיקון 190 ופמילי אופיס (5)
       { kw: 'תיקון 190 חסרונות',                 cat: 'תיקון 190 ופמילי אופיס' },
       { kw: 'קופת גמל תיקון 190',                cat: 'תיקון 190 ופמילי אופיס' },
       { kw: 'שירותי פמילי אופיס',                 cat: 'תיקון 190 ופמילי אופיס' },
       { kw: 'פמילי אופיס ניהול הון',             cat: 'תיקון 190 ופמילי אופיס' },
       { kw: 'תכנון פיננסי למשפחות',              cat: 'תיקון 190 ופמילי אופיס' },
 
-      // 7. ביטוחים אלמנטריים, עסקים ונסיעות לחו"ל
-      { kw: 'ביטוח רכב לעסק',                    cat: 'ביטוחים אלמנטריים, עסקים ונסיעות לחו"ל' },
-      { kw: 'ביטוח רכב עסקי השוואה',             cat: 'ביטוחים אלמנטריים, עסקים ונסיעות לחו"ל' },
-      { kw: 'ביטוח עסק קטן',                     cat: 'ביטוחים אלמנטריים, עסקים ונסיעות לחו"ל' },
+      // 7. ביטוחים אלמנטריים, עסקים ונסיעות לחו"ל (10)
+      { kw: 'ביטוח אחריות מקצועית מחיר',          cat: 'ביטוחים אלמנטריים, עסקים ונסיעות לחו"ל' },
+      { kw: 'ביטוח עובדים',                      cat: 'ביטוחים אלמנטריים, עסקים ונסיעות לחו"ל' },
+      { kw: 'ביטוח עסק',                         cat: 'ביטוחים אלמנטריים, עסקים ונסיעות לחו"ל' },
       { kw: 'ביטוח משרד',                        cat: 'ביטוחים אלמנטריים, עסקים ונסיעות לחו"ל' },
+      { kw: 'ביטוח משאיות לעסק',                 cat: 'ביטוחים אלמנטריים, עסקים ונסיעות לחו"ל' },
+      { kw: 'ביטוח רכב השוואה',                  cat: 'ביטוחים אלמנטריים, עסקים ונסיעות לחו"ל' },
       { kw: 'ביטוח דירה ותכולה',                 cat: 'ביטוחים אלמנטריים, עסקים ונסיעות לחו"ל' },
-      { kw: 'ביטוח מבנה דירה',                   cat: 'ביטוחים אלמנטריים, עסקים ונסיעות לחו"ל' },
+      { kw: 'ביטוח מבנה דירה צד ג',              cat: 'ביטוחים אלמנטריים, עסקים ונסיעות לחו"ל' },
       { kw: 'ביטוח נסיעות לחו"ל מחיר',            cat: 'ביטוחים אלמנטריים, עסקים ונסיעות לחו"ל' },
       { kw: 'ביטוח נסיעות לחו"ל למשפחה',         cat: 'ביטוחים אלמנטריים, עסקים ונסיעות לחו"ל' },
     ];
@@ -992,8 +1012,8 @@
         removeFromSEO(kw, true);
         showToast('הוסר מהרשימה: ' + kw, 'remove');
       } else {
-        if (seoKeywords.length >= 50) {
-          showToast('הגעת למגבלה של 50 מילות מפתח!', 'error');
+        if (seoKeywords.length >= MAX_SEO_KEYWORDS) {
+          showToast('הגעת למגבלה של ' + MAX_SEO_KEYWORDS + ' מילות מפתח!', 'error');
           return;
         }
         seoKeywords.push({ kw, cat });
@@ -1016,7 +1036,7 @@
       const kw = input.value.trim();
       if (!kw) return;
       if (isInSEO(kw)) { showToast('מילה זו כבר ברשימה', 'error'); return; }
-      if (seoKeywords.length >= 50) { showToast('הגעת למגבלה של 50 מילות מפתח!', 'error'); return; }
+      if (seoKeywords.length >= MAX_SEO_KEYWORDS) { showToast('הגעת למגבלה של ' + MAX_SEO_KEYWORDS + ' מילות מפתח!', 'error'); return; }
       seoKeywords.push({ kw, cat: 'כללי' });
       input.value = '';
       updateSEOBadge();
@@ -1035,24 +1055,24 @@
 
     function updateSEOBadge() {
       const count = seoKeywords.length;
-      const full  = count >= 50;
+      const full  = count >= MAX_SEO_KEYWORDS;
       const badge       = document.getElementById('seoBadge');
       const headerBadge = document.getElementById('seoHeaderBadge');
       const bar         = document.getElementById('seoProgressBar');
       const countLabel  = document.getElementById('seoCountLabel');
       const slotLabel   = document.getElementById('seoSlotLabel');
       if (badge) {
-        badge.textContent = count + '/50';
+        badge.textContent = count + '/' + MAX_SEO_KEYWORDS;
         badge.className   = `text-xs font-extrabold px-2.5 py-1 rounded-full ${full ? 'bg-rose-500' : 'bg-emerald-500'} text-white`;
       }
       if (headerBadge) {
-        headerBadge.textContent = count + '/50';
+        headerBadge.textContent = count + '/' + MAX_SEO_KEYWORDS;
         headerBadge.className   = `${full ? 'bg-rose-100 text-rose-600' : 'bg-white text-amber-600'} text-xs font-extrabold px-1.5 py-0.5 rounded-full leading-none`;
       }
-      if (bar) bar.style.width = (count / 50 * 100) + '%';
+      if (bar) bar.style.width = (count / MAX_SEO_KEYWORDS * 100) + '%';
       if (bar) bar.className = `h-1.5 rounded-full transition-all duration-300 ${full ? 'bg-rose-500' : 'bg-emerald-500'}`;
       if (countLabel) countLabel.textContent = count + ' מילות מפתח נבחרו';
-      if (slotLabel)  slotLabel.textContent  = full ? 'מלא' : (50 - count) + ' מקומות פנויים';
+      if (slotLabel)  slotLabel.textContent  = full ? 'מלא' : (MAX_SEO_KEYWORDS - count) + ' מקומות פנויים';
       if (slotLabel)  slotLabel.className    = `text-xs font-semibold ${full ? 'text-rose-400' : 'text-emerald-400'}`;
     }
 
